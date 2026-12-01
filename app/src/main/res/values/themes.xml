@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.EventApp2024_2025" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">#5669ff</item>
+    </style>
+
+    <style name="Theme.EventApp2024_2025" parent="Base.Theme.EventApp2024_2025" />
+</resources>
